@@ -1,2 +1,2 @@
 schema,date,signal,ensemble,z_vrp,z_skew,z_pcr,z_term,score,regime_favorable,macro_favorable,trend_er,blocked_by,generated_utc
-2,2026.12.07,NONE,-0.0208,0.1035,-0.7066,0.5620,-0.0421,1.5,1,0,0.2333,SCORE,2026-12-08T08:29:48Z
+2,2026.12.08,NONE,-0.0363,0.1765,-0.5718,0.3695,-0.1194,1.5,1,0,0.3269,SCORE,2026-12-09T07:52:20Z
